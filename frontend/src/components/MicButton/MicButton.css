@@ -1,0 +1,57 @@
+.btn-mic {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.btn-mic .icon {
+  font-size: 32px;
+  color: white;
+  user-select: none;
+}
+
+/* UNMUTED state (green) */
+.btn-mic.unmuted {
+  background: #4CAF50;
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.4);
+}
+
+.btn-mic.unmuted:hover {
+  background: #5CBF60;
+  box-shadow: 0 6px 16px rgba(76, 175, 80, 0.5);
+}
+
+.btn-mic.unmuted:active {
+  transform: scale(0.95);
+}
+
+/* MUTED state (gray) */
+.btn-mic.muted {
+  background: #757575;
+  box-shadow: 0 4px 12px rgba(117, 117, 117, 0.4);
+}
+
+.btn-mic.muted:hover {
+  background: #888888;
+}
+
+.btn-mic.muted:active {
+  transform: scale(0.95);
+}
+
+/* DISABLED state */
+.btn-mic.disabled {
+  background: #424242;
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+  box-shadow: none;
+}
+

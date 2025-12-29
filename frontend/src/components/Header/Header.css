@@ -1,0 +1,29 @@
+.header {
+  height: 50px;
+  width: 100%;
+  background: linear-gradient(180deg, #1a5276 0%, #2980b9 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 15px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+
+.header-time {
+  font-size: 24px;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.header-logo {
+  height: 35px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+}
+

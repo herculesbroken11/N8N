@@ -1,0 +1,49 @@
+.btn-conversation {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.btn-conversation .icon {
+  font-size: 32px;
+  color: white;
+  user-select: none;
+}
+
+/* START state (purple gradient) */
+.btn-conversation.start {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.btn-conversation.start:hover {
+  background: linear-gradient(135deg, #7c8ff0 0%, #8a5bb5 100%);
+  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.5);
+}
+
+.btn-conversation.start:active {
+  transform: scale(0.95);
+}
+
+/* STOP state (green gradient) */
+.btn-conversation.stop {
+  background: linear-gradient(135deg, #4CAF50 0%, #388E3C 100%);
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.4);
+}
+
+.btn-conversation.stop:hover {
+  background: linear-gradient(135deg, #5CBF60 0%, #43A047 100%);
+  box-shadow: 0 6px 16px rgba(76, 175, 80, 0.5);
+}
+
+.btn-conversation.stop:active {
+  transform: scale(0.95);
+}
+

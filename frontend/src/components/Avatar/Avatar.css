@@ -1,0 +1,142 @@
+.avatar-container {
+  height: 330px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-top: 50px;
+  background: linear-gradient(180deg, 
+    #2980b9 0%, 
+    #1a5276 50%,
+    #154360 100%
+  );
+  overflow: hidden;
+}
+
+.avatar {
+  max-width: 330px;
+  max-height: 330px;
+  width: auto;
+  height: auto;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-image {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-img {
+  max-width: 330px;
+  max-height: 330px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Avatar animations */
+.avatar.idle {
+  animation: avatar-breathe 4s ease-in-out infinite;
+}
+
+.avatar.connecting {
+  animation: avatar-pulse-fast 1s ease-in-out infinite;
+}
+
+.avatar.ready {
+  animation: avatar-pulse-medium 2.5s ease-in-out infinite;
+}
+
+.avatar.listening {
+  animation: avatar-pulse-attentive 1.5s ease-in-out infinite;
+}
+
+.avatar.speaking {
+  animation: avatar-pulse-speaking 2s ease-in-out infinite;
+}
+
+.avatar.error {
+  animation: avatar-shake 0.5s ease-out;
+  filter: grayscale(0.3);
+  opacity: 0.9;
+}
+
+.avatar.error-idle {
+  animation: avatar-breathe-slow 5s ease-in-out infinite;
+  filter: grayscale(0.3);
+  opacity: 0.9;
+}
+
+@keyframes avatar-breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+@keyframes avatar-pulse-fast {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+}
+
+@keyframes avatar-pulse-medium {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.015); }
+}
+
+@keyframes avatar-pulse-attentive {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+
+@keyframes avatar-pulse-speaking {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+@keyframes avatar-shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  75% { transform: translateX(10px); }
+}
+
+@keyframes avatar-breathe-slow {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.01); }
+}
+
+/* Lip-sync mouth states */
+.avatar-mouth {
+  transition: all 0.08s ease-out;
+}
+
+.avatar-mouth.closed {
+  height: 3px;
+  width: 30px;
+  border-radius: 10px;
+}
+
+.avatar-mouth.open-small {
+  height: 10px;
+  width: 25px;
+  border-radius: 50%;
+}
+
+.avatar-mouth.open-medium {
+  height: 18px;
+  width: 30px;
+  border-radius: 50%;
+}
+
+.avatar-mouth.open-large {
+  height: 25px;
+  width: 35px;
+  border-radius: 50%;
+}
+
